@@ -1,0 +1,18 @@
+{
+  "name": "vmc-operator-hmi",
+  "version": "1.0.0",
+  "description": "Responsive full-stack HMI that guides one VMC operator from power-on through machine checks, tool loading, workpiece setup and ready review to a simulated operation start.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "license": "MIT"
+}

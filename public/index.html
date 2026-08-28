@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VMC Operator HMI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header id="topbar">
+      <div class="brand">
+        <span class="logo">⛭</span>
+        <div>
+          <h1>VMC Operator HMI</h1>
+          <p id="jobName">–</p>
+        </div>
+      </div>
+      <div class="head-right">
+        <div id="powerLed" class="led off"><span class="dot"></span><span class="ledtext">POWER OFF</span></div>
+        <div id="statusLed" class="led ready"><span class="dot"></span><span class="ledtext">READY</span></div>
+      </div>
+    </header>
+
+    <nav id="progress">
+      <ol id="steps"></ol>
+      <div class="bar"><span id="barFill"></span></div>
+    </nav>
+
+    <main id="screen">
+      <!-- Boot screen -->
+      <section id="view-boot" class="view">
+        <div class="boot-inner">
+          <span class="boot-icon">⏻</span>
+          <h2>Machine is powered off</h2>
+          <p>Press POWER ON to start the start-up guidance sequence.</p>
+          <button id="btnPower" class="btn btn-lg btn-amber">POWER ON</button>
+        </div>
+      </section>
+
+      <!-- Operator screen (machine / tools / work / ready / operation) -->
+      <section id="view-stage" class="view hidden">
+        <div id="stageHeader">
+          <div>
+            <span id="stageTag" class="tag"></span>
+            <h2 id="stageTitle"></h2>
+          </div>
+          <span id="stageCount" class="count"></span>
+        </div>
+        <p id="stageInstruction" class="instruction"></p>
+        <div id="jobChips" class="chips"></div>
+
+        <!-- item-by-item confirmation area -->
+        <div id="itemArea" class="item-area"></div>
+
+        <!-- ready review table -->
+        <div id="readyArea" class="ready-area hidden"></div>
+
+        <!-- operation area -->
+        <div id="opArea" class="op-area hidden"></div>
+
+        <div id="stageActions" class="actions">
+          <button id="btnNext" class="btn btn-lg btn-green hidden" disabled>NEXT STAGE</button>
+        </div>
+      </section>
+    </main>
+
+    <footer id="statusbar">
+      <span id="footMsg">Connected</span>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
