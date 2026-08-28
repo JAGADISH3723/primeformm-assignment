@@ -4,8 +4,9 @@ Responsive full-stack HMI that guides one VMC operator from power-on through
 machine checks, tool loading, workpiece setup and ready review to a simulated
 operation start.
 
-**Live demo:** <https://vmc-hmi.trycloudflare.com> (Cloudflare quick tunnel,
-issued per launch — see note below)
+**Live demo:** <https://probably-released-talent-processor.trycloudflare.com>
+(Cloudflare quick tunnel — the subdomain changes each launch; current link kept
+alive for the review period)
 
 ## Operator flow
 
