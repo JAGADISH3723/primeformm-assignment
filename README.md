@@ -72,8 +72,21 @@ page or opening it on another device continues the same session.
 The app is a standard Node/Express service. Deploy it to any Node host
 (Render, Fly.io, Railway, Vercel) with `npm start`.
 
+### One-click on Render (recommended, free)
+
+The repo includes a `render.yaml` Blueprint:
+
+1. Sign in at https://dashboard.render.com
+2. Click **New → Blueprint**
+3. Paste the repo URL `https://github.com/JAGADISH3723/primeformm-assignment`
+4. Render reads `render.yaml`, creates the web service and gives a public URL
+
+Free instances spin down after ~15 min of inactivity and cold-start in under a
+minute on the next request. Machine state is persisted to `data/state.json` on
+the instance disk.
+
 For the review period it is also exposed through an anonymous Cloudflare quick
-tunnel:
+tunnel (subdomain changes each launch, lives only while the local process runs):
 
 ```bash
 cloudflared tunnel --url http://localhost:3000

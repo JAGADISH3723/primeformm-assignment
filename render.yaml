@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: vmc-operator-hmi
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /api/state
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
